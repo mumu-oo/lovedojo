@@ -1,0 +1,24 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>連結 ・ 貴樣ノ正義</title><link rel="stylesheet" href="assets/style.css"></head>
+<body><header class="nav"><div class="in"><span class="brand">貴樣ノ正義</span><a href="index.html">首頁</a> <a href="gallery.html">圖庫</a> <a href="blog.html">文章</a> <a href="links.html">連結</a></div></header><div class="wrap"><h2 class="sec">連結</h2><div class="bio"><div class="body"><p>リンクとバナーはご自由にどうぞ。報告不要、一報があれば嬉しいです。</p><p>連絡先：PIXIV ・ Twitter ・ HP</p></div></div></div>
+<footer>貴樣ノ正義 ・ lovedojo ・ since 2013.09.11 ・ 圖書館戰爭二次創作 ・ 由穆穆與歐歐一起搶救重建</footer>
+
+<div id="lb"><span class="x">&times;</span><span class="nav-btn prev">&#8249;</span>
+<img src=""><span class="nav-btn next">&#8250;</span></div>
+<script>
+(function(){var imgs=[],i=0;var lb=document.getElementById('lb'),im=lb.querySelector('img');
+document.querySelectorAll('[data-full]').forEach(function(a,k){a.addEventListener('click',function(e){
+e.preventDefault();imgs=Array.from(document.querySelectorAll('[data-full]'));i=imgs.indexOf(a);show();});});
+function show(){im.src=imgs[i].getAttribute('data-full');lb.classList.add('on');}
+function close(){lb.classList.remove('on');im.src='';}
+lb.querySelector('.x').onclick=close;
+lb.onclick=function(e){if(e.target===lb)close();};
+lb.querySelector('.prev').onclick=function(){i=(i-1+imgs.length)%imgs.length;show();};
+lb.querySelector('.next').onclick=function(){i=(i+1)%imgs.length;show();};
+document.addEventListener('keydown',function(e){if(!lb.classList.contains('on'))return;
+if(e.key==='Escape')close();if(e.key==='ArrowLeft')lb.querySelector('.prev').click();
+if(e.key==='ArrowRight')lb.querySelector('.next').click();});
+})();
+</script>
+</body></html>
